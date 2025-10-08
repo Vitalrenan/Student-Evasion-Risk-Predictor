@@ -1,0 +1,46 @@
+Dicionário de Variáveis - Modelo Preditivo de Evasão Acadêmica
+Este documento descreve cada uma das colunas (variáveis) presentes no arquivo generated_churn_data.csv.
+Dados Demográficos e Acadêmicos
+•	idade: Idade do aluno em anos.
+•	genero: Gênero autodeclarado pelo aluno ('Masculino', 'Feminino', 'Outro').
+•	state: Sigla do estado (UF) de residência do aluno.
+•	city: Cidade de residência do aluno.
+•	modalidade: Modalidade de ensino do curso ('Online', 'Presencial').
+•	curso: Nome do curso em que o aluno está matriculado.
+•	semestre: Semestre atual que o aluno está cursando.
+•	matricula_tardia: Indicador sobre o momento da matrícula.
+o	-1: Matrícula realizada adiantadamente (antes do prazo).
+o	0: Matrícula realizada dentro do prazo.
+o	1: Matrícula realizada com atraso (após o início das aulas).
+•	percentual_bolsa: Percentual de bolsa de estudos que o aluno possui (de 0 a 100).
+Dados de Desempenho e Engajamento
+•	freq_aulas: Frequência média do aluno nas aulas, em percentual (de 0.0 a 1.0).
+•	disc_grades: Média geral das notas do aluno nas disciplinas cursadas.
+•	reprovacoes: Número total de reprovações no histórico acadêmico do aluno.
+•	tempo_liq_estudo: Média de horas líquidas de estudo do aluno na plataforma por semana.
+•	ava_acessos_aprend: Número total de acessos do aluno ao Ambiente Virtual de Aprendizagem (AVA).
+•	ava_acessos_secret: Número total de acessos do aluno ao portal da secretaria online.
+•	ava_acessos_exerc: Número total de acessos do aluno à página de exercícios e tarefas.
+Dados de Interação e Suporte
+•	tutoria_attempts: Quantidade de vezes que o aluno iniciou um contato com a tutoria.
+•	tutoria_success: Quantidade de vezes que o aluno avaliou o atendimento da tutoria como positivo ou que resolveu seu problema.
+•	tutoria_sentimento: Análise de sentimento extraída das conversas com a tutoria, variando de -1.0 (muito negativo) a 1.0 (muito positivo).
+Dados Financeiros
+•	pagamento_em_dia: Indicador binário se o aluno está com as mensalidades em dia.
+o	1: Sim, pagamentos em dia.
+o	0: Não, possui pendências.
+•	divida_aging: Caso haja dívida, representa o número de dias de atraso da parcela mais antiga. Se não há dívida, o valor é 0.
+Dados do ENEM
+•	enem_mat: Nota na prova de Matemática e suas tecnologias.
+•	enem_red: Nota na Redação.
+•	enem_ling: Nota na prova de Linguagens, códigos e suas tecnologias.
+•	enem_hum: Nota na prova de Ciências humanas e suas tecnologias.
+•	enem_nat: Nota na prova de Ciências da natureza e suas tecnologias.
+Segmentos (Perfis Gerados)
+•	engagement: Perfil de engajamento do aluno, usado para gerar os dados ('High' ou 'Low').
+•	academic_performance: Perfil de desempenho acadêmico do aluno ('Good' ou 'Poor').
+•	payment_status: Perfil do status financeiro do aluno ('Good' ou 'Bad').
+Variável Alvo (Target)
+•	churn: A variável que o modelo deve prever.
+o	1: O aluno evadiu (cancelou a matrícula ou abandonou o curso).
+o	0: O aluno continua ativo.

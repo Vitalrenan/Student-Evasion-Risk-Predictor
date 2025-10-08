@@ -1,0 +1,59 @@
+# --- Python Virtual Environments ---
+# Ignore the virtual environment folder to avoid committing installed packages.
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# --- Python Artifacts ---
+# Ignore Python bytecode, cache, and distribution files.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*build/
+*dist/
+*.egg-info/
+*.egg
+
+# --- IDE & Editor Configurations ---
+# Ignore settings files from common editors like VS Code, PyCharm, and Sublime.
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Operating System Files ---
+# Ignore system-specific metadata files.
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs & Secrets ---
+# Ignore log files and environment variables containing sensitive data.
+*.log
+.env
+*.env.*
+
+# --- Notebooks ---
+# Ignore notebook checkpoints.
+.ipynb_checkpoints
+
+# --- Testing & Coverage ---
+# Ignore testing artifacts and coverage reports.
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Optional Project-Specific Files ---
+# Uncomment and adapt these lines if you have large data files,
+# trained models, or other assets you don't want in version control.
+#
+# *.csv
+# *.xlsx
+# *.db
+# *.sqlite3
+# *.pkl
+# *.joblib
+# *.h5
